@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="box" id="box">
+            <div class="date" id="date">
+                <h3>23 august 2018</h3>
+            </div>
+            <div class="title" id="title">
+                <h1>To Do List</h1>
+                <div class="listitem" id="listitem">
+                <ul class="items" id="items">
+
+                </ul>
+            </div>
+            </div>
+            
+        </div>
+        <button class="addbtn" id="addbtn" onclick="addbt()">+</button>
+    </div>
+
+    <div class="popup" id="popup">
+        <div class="additem">
+            <div>
+                <h2>Add your works to do!</h2>
+            <div class="inputtab" id="inputtab">
+                <input type="text" placeholder="enter..." id="input">
+            </div>
+            <div class="btns">
+                <button onclick="add()">Add</button>
+                <button onclick="cancel()">Cancel</button>
+            </div>
+            </div>
+            
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
